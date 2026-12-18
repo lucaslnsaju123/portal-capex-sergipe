@@ -1,14 +1,12 @@
-# Portal CAPEX - Sergipe | Protótipo v1.0
+# Portal CAPEX Sergipe v1.2 - Protótipo visual
 
-Interface demonstrativa em HTML, CSS e JavaScript puro. Não usa bibliotecas externas, servidor ou credenciais.
+Mantém o dashboard v1.0, com tela de entrada demonstrativa e **página administrativa independente** (`admin.html`). O botão Administração no portal abre essa página.
 
-## Executar
-Abra `index.html` no navegador. Navegue pelas seis seções, filtre projetos e exporte o CSV demonstrativo em Relatórios.
+## Testar
+Abra `index.html` e clique em Visualizar portal demonstrativo. Clique em Administração para abrir `admin.html`.
 
-## Publicar futuramente
-Versione os arquivos em um repositório Git e escolha a hospedagem após definir a política de acesso. **GitHub Pages e hospedagem estática pública não oferecem, por si só, restrição de acesso por domínio de e-mail.** Não publique dados internos ou sensíveis sem uma solução de autenticação e autorização validada pela empresa.
+## Atenção
+**Não existe autenticação real nesta versão.** Qualquer pessoa com acesso aos arquivos pode abrir `admin.html` diretamente. Nenhuma senha é validada, alterada ou armazenada. Os campos são apenas ilustrativos e devem ser testados sem credenciais reais. Não publique informações internas ou confidenciais.
 
-## Próximas integrações
-1. Substituir os dados fictícios por dados autorizados.
-2. Definir arquitetura de autenticação e controle de acesso.
-3. Integrar cronogramas, fotos e indicadores com fontes de dados confiáveis.
+## Produção
+Para que somente Lucas possa alterar a senha, é necessário autenticação administrativa individual no servidor, autorização para a operação, sessão segura e proteção dos dados e arquivos. A senha compartilhada dos visitantes deve ser validada no servidor e armazenada como hash seguro. Implantar somente em infraestrutura autorizada pela TI da Iguá.
